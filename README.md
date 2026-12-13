@@ -1,6 +1,10 @@
 # linux-zero-trust-full-enforcement-default-drop
 99% Security Hardening Drop by default
+
+
 # Linux Zero-Trust & Full Enforcement (Default DROP)
+<img width="1185" height="674" alt="image" src="https://github.com/user-attachments/assets/ffbf03af-54db-4fa8-8072-dda9e47b59f0" />
+
 
 ![Linux Zero-Trust Power Security Banner](readme_banner.png)
 
