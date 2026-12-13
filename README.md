@@ -59,3 +59,17 @@ cd /opt/sn1per && sudo ./install.sh
 ```bash
 sudo ./scripts/security_audit.sh
 ```
+
+Push to GitHub
+Create a new empty public repository named linux-zero-trust-full-enforcement-default-drop at [github.com/new](https://github.com/new) (do not initialize with a README).
+
+Save the Power Security banner image into the root folder as readme_banner.png.
+
+Commit and push:
+
+Bash
+git init -b main
+git add .
+git commit -m "Initial release: Linux Zero-Trust & Full Enforcement (Default DROP)"
+git remote add origin https://github.com/JoaquinHernandez/linux-zero-trust-full-enforcement-default-drop.git
+git push -u origin main
